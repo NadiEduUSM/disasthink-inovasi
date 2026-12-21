@@ -10,8 +10,9 @@ Laman maklumat bagi inovasi **DISASTHINK: Makmal 3D Gerakan Jisim Berasaskan Per
 
 ```
 index.html     Laman inovasi (satu fail; gambar terbenam)
-video.mp4      Video demonstrasi (1280p, ~12 MB)
-dokumen/       Kertas Kerja, Manual Pengguna dan Poster A1 (PDF)
+video.mp4      Video demonstrasi (720p, ~9 MB)
+paparan/       Halaman dokumen sebagai imej bertanda air (paparan sahaja,
+               tiada fail PDF untuk dimuat turun)
 LICENSE        Lesen (CC BY-NC-SA 4.0)
 ```
 
